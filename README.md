@@ -79,7 +79,18 @@ Run the tests with `python -m pytest`.
 
 ## 📊 Results
 
-`evaluate.py` saves the test metrics to `artifacts/metrics.json` and the confusion matrix to
+Results of the Kaggle notebook on the test split of 100 images (5 per species):
+
+| Metric | Value |
+|--------|-------|
+| Accuracy | **0.99** |
+| Macro F1 | **0.99** |
+| Top-3 accuracy | **1.00** |
+
+99 of 100 photos were classified correctly. The only mistake was an Abbott's booby predicted as an albatross,
+and the correct species was still among the top 3 guesses.
+
+When running locally, `evaluate.py` saves the metrics to `artifacts/metrics.json` and the confusion matrix to
 `artifacts/confusion_matrix.png`.
 
 ## ⚠️ Limitations
